@@ -9,7 +9,7 @@ import base64, io, math, os, random
 import numpy as np
 from PIL import Image
 
-TITLE = "HELLO, WORLD"
+TITLE = "cameron laszlo"
 SUBTITLE = "decision-making . embodiment . consciousness"
 SEED = 7
 
