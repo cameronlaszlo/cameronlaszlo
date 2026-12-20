@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/moss-banner.svg" alt="pixel moss growing around the words HELLO, WORLD" width="100%" />
+  <img src="assets/moss-banner.svg" alt="pixel moss growing around the words cameron laszlo" width="100%" />
 </p>
 
 <p align="center">
